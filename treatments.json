@@ -1,0 +1,585 @@
+{
+  "Apple___Apple_scab": {
+    "crop": "Apple",
+    "disease": "Apple Scab",
+    "is_healthy": false,
+    "symptoms": "Olive-green to black velvety spots on leaves and fruit; leaves may curl and drop early; scabby, cracked patches on fruit skin.",
+    "treatment": [
+      "Apply a fungicide containing myclobutanil, captan, or sulfur at bud break and repeat every 7-10 days during wet spring weather.",
+      "Remove and destroy infected leaves and fruit to reduce fungal spores overwintering in the orchard.",
+      "Prune trees to improve air circulation and speed up leaf drying after rain."
+    ],
+    "prevention": [
+      "Plant scab-resistant apple varieties where possible.",
+      "Rake and dispose of fallen leaves every autumn.",
+      "Avoid overhead irrigation; water at the base of the tree."
+    ]
+  },
+  "Apple___Black_rot": {
+    "crop": "Apple",
+    "disease": "Black Rot",
+    "is_healthy": false,
+    "symptoms": "Purple-bordered brown leaf spots ('frog-eye leaf spot'), rotting fruit with concentric rings, and cankers on branches.",
+    "treatment": [
+      "Prune out dead or cankered wood at least 6 inches below visible infection and destroy prunings.",
+      "Apply fungicides (captan or thiophanate-methyl) starting at pink bud stage through summer.",
+      "Remove mummified fruit from the tree and ground."
+    ],
+    "prevention": [
+      "Maintain tree vigor with proper fertilization and watering.",
+      "Avoid wounding bark during orchard operations.",
+      "Sanitize pruning tools between cuts."
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "crop": "Apple",
+    "disease": "Cedar Apple Rust",
+    "is_healthy": false,
+    "symptoms": "Bright yellow-orange spots on leaves that later develop tube-like structures underneath; can cause premature leaf drop.",
+    "treatment": [
+      "Apply protectant fungicide (myclobutanil or mancozeb) from pink bud stage through several weeks after petal fall.",
+      "Remove nearby cedar/juniper trees within a 2-mile radius if feasible, as they host the alternate life stage.",
+      "Remove galls from cedar trees in late winter before spores are released."
+    ],
+    "prevention": [
+      "Choose rust-resistant apple cultivars.",
+      "Avoid planting apples near ornamental junipers/cedars.",
+      "Monitor closely during warm, wet spring weather."
+    ]
+  },
+  "Apple___healthy": {
+    "crop": "Apple",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected. Leaf color and texture appear normal.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Maintain a regular watering and fertilization schedule.",
+      "Inspect leaves periodically for early signs of pests or disease.",
+      "Prune annually to keep good air circulation."
+    ]
+  },
+  "Blueberry___healthy": {
+    "crop": "Blueberry",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Keep soil pH between 4.5-5.5 for optimal blueberry health.",
+      "Ensure good drainage and consistent watering.",
+      "Mulch to suppress weeds and retain moisture."
+    ]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "crop": "Cherry",
+    "disease": "Powdery Mildew",
+    "is_healthy": false,
+    "symptoms": "White powdery fungal growth on leaves and shoots; leaves may curl, pucker, or become distorted.",
+    "treatment": [
+      "Apply sulfur-based or potassium bicarbonate fungicide at first sign of disease.",
+      "Prune affected shoots and remove infected leaves.",
+      "Improve air circulation by thinning dense canopy growth."
+    ],
+    "prevention": [
+      "Avoid excessive nitrogen fertilization which promotes susceptible new growth.",
+      "Space trees properly for airflow.",
+      "Water at soil level rather than overhead."
+    ]
+  },
+  "Cherry_(including_sour)___healthy": {
+    "crop": "Cherry",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Maintain balanced fertilization.",
+      "Prune regularly for airflow.",
+      "Monitor for early pest/disease signs."
+    ]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "crop": "Corn (Maize)",
+    "disease": "Gray Leaf Spot (Cercospora Leaf Spot)",
+    "is_healthy": false,
+    "symptoms": "Small tan/gray rectangular lesions on leaves that run parallel to leaf veins, eventually merging and killing large leaf areas.",
+    "treatment": [
+      "Apply a foliar fungicide (strobilurin or triazole based) if disease appears before tasseling.",
+      "Rotate crops with a non-host such as soybean for at least one year.",
+      "Remove and till under infected crop residue after harvest."
+    ],
+    "prevention": [
+      "Plant resistant/tolerant hybrids.",
+      "Avoid continuous corn planting in the same field.",
+      "Ensure good field drainage and avoid excess plant density."
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "crop": "Corn (Maize)",
+    "disease": "Common Rust",
+    "is_healthy": false,
+    "symptoms": "Small, circular to elongate brown/cinnamon colored pustules scattered on both leaf surfaces.",
+    "treatment": [
+      "Apply fungicide (azoxystrobin or propiconazole) if rust appears early and severely before tasseling.",
+      "Monitor fields regularly during cool, humid weather when rust spreads fastest."
+    ],
+    "prevention": [
+      "Plant rust-resistant corn hybrids.",
+      "Avoid late planting which increases exposure to rust spores.",
+      "Maintain balanced soil fertility."
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "crop": "Corn (Maize)",
+    "disease": "Northern Leaf Blight",
+    "is_healthy": false,
+    "symptoms": "Long, cigar-shaped gray-green to tan lesions on leaves, typically starting on lower leaves and moving upward.",
+    "treatment": [
+      "Apply foliar fungicide at first sign of lesions, especially in susceptible hybrids.",
+      "Rotate with non-host crops such as soybean.",
+      "Till or bury infected crop residue after harvest to reduce spore survival."
+    ],
+    "prevention": [
+      "Choose resistant hybrids where available.",
+      "Avoid continuous corn-on-corn planting.",
+      "Scout fields weekly during humid conditions."
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "crop": "Corn (Maize)",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Practice crop rotation.",
+      "Maintain balanced fertilization and adequate spacing.",
+      "Scout fields periodically for early pest/disease detection."
+    ]
+  },
+  "Grape___Black_rot": {
+    "crop": "Grape",
+    "disease": "Black Rot",
+    "is_healthy": false,
+    "symptoms": "Small brown circular spots on leaves with dark borders; fruit shrivels into hard black 'mummies'.",
+    "treatment": [
+      "Apply fungicide (mancozeb or myclobutanil) starting at bud break, continuing through the season on a 10-14 day schedule.",
+      "Remove and destroy mummified berries and infected canes during dormant pruning.",
+      "Improve canopy airflow through proper trellising and leaf pulling."
+    ],
+    "prevention": [
+      "Sanitize the vineyard by removing plant debris each season.",
+      "Choose resistant grape varieties when establishing new vineyards.",
+      "Avoid overhead irrigation."
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "crop": "Grape",
+    "disease": "Esca (Black Measles)",
+    "is_healthy": false,
+    "symptoms": "Tiger-stripe pattern of yellow/red discoloration between leaf veins; dark spots on berries; internal wood streaking.",
+    "treatment": [
+      "Prune out and destroy infected wood well below visible symptoms during dry weather.",
+      "Apply wound-protectant fungicide/sealant to pruning cuts.",
+      "Avoid large pruning wounds; use double-pruning technique in high-risk vineyards."
+    ],
+    "prevention": [
+      "Use certified disease-free planting material.",
+      "Prune during dry periods to reduce infection risk.",
+      "Maintain vine health with balanced irrigation and nutrition."
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "crop": "Grape",
+    "disease": "Leaf Blight (Isariopsis Leaf Spot)",
+    "is_healthy": false,
+    "symptoms": "Angular reddish-brown spots on leaves that can merge, causing leaves to dry out and drop prematurely.",
+    "treatment": [
+      "Apply copper-based or mancozeb fungicide at first sign of spots.",
+      "Remove and destroy heavily infected leaves.",
+      "Improve canopy ventilation through leaf thinning."
+    ],
+    "prevention": [
+      "Avoid dense canopy growth.",
+      "Practice good vineyard sanitation each dormant season.",
+      "Monitor closely during warm, humid weather."
+    ]
+  },
+  "Grape___healthy": {
+    "crop": "Grape",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Maintain proper trellising and canopy management.",
+      "Practice vineyard sanitation each season.",
+      "Monitor regularly for early pest/disease signs."
+    ]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "crop": "Orange",
+    "disease": "Citrus Greening (Huanglongbing)",
+    "is_healthy": false,
+    "symptoms": "Blotchy mottled yellowing of leaves (asymmetric across the midrib), lopsided/bitter fruit, and twig dieback. No cure exists once infected.",
+    "treatment": [
+      "There is no cure; remove and destroy infected trees promptly to prevent spread.",
+      "Control the Asian citrus psyllid (the disease vector) using recommended insecticides.",
+      "Consult local agricultural extension services for area-wide management programs."
+    ],
+    "prevention": [
+      "Plant only certified disease-free nursery stock.",
+      "Regularly scout for and control psyllid populations.",
+      "Remove abandoned or infected citrus trees near your orchard."
+    ]
+  },
+  "Peach___Bacterial_spot": {
+    "crop": "Peach",
+    "disease": "Bacterial Spot",
+    "is_healthy": false,
+    "symptoms": "Small, dark, water-soaked spots on leaves that turn purple/brown and may fall out leaving a 'shot-hole' look; sunken lesions on fruit.",
+    "treatment": [
+      "Apply copper-based bactericide sprays during dormant season and early growing season.",
+      "Avoid excessive nitrogen fertilization, which increases susceptibility.",
+      "Prune to improve air circulation and reduce leaf wetness duration."
+    ],
+    "prevention": [
+      "Plant resistant peach varieties where available.",
+      "Avoid overhead irrigation.",
+      "Space trees adequately for airflow."
+    ]
+  },
+  "Peach___healthy": {
+    "crop": "Peach",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Maintain balanced fertilization and irrigation.",
+      "Prune annually for good airflow.",
+      "Scout regularly for early pest/disease signs."
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "crop": "Bell Pepper",
+    "disease": "Bacterial Spot",
+    "is_healthy": false,
+    "symptoms": "Small, water-soaked, dark spots on leaves and fruit that may have a yellow halo; leaves can yellow and drop.",
+    "treatment": [
+      "Apply copper-based bactericide combined with mancozeb to slow bacterial resistance development.",
+      "Remove and destroy infected plant debris.",
+      "Avoid working in fields when foliage is wet to prevent spreading bacteria."
+    ],
+    "prevention": [
+      "Use certified disease-free seed and transplants.",
+      "Rotate crops with non-solanaceous plants for 2-3 years.",
+      "Avoid overhead irrigation."
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "crop": "Bell Pepper",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Rotate crops each season.",
+      "Maintain balanced watering and fertilization.",
+      "Scout regularly for pests and early disease signs."
+    ]
+  },
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "disease": "Early Blight",
+    "is_healthy": false,
+    "symptoms": "Dark brown spots with concentric rings ('target spot' pattern) on older/lower leaves first, surrounded by a yellow halo.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil or mancozeb) at first symptom appearance and repeat every 7-10 days.",
+      "Remove and destroy heavily infected lower leaves.",
+      "Ensure adequate plant nutrition, especially nitrogen, to reduce susceptibility."
+    ],
+    "prevention": [
+      "Rotate crops with non-solanaceous plants for at least 2 years.",
+      "Use certified disease-free seed potatoes.",
+      "Avoid overhead irrigation; water early in the day so foliage dries quickly."
+    ]
+  },
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "is_healthy": false,
+    "symptoms": "Water-soaked pale to dark green lesions on leaves that quickly turn brown/black; white fungal growth on leaf undersides in humid conditions; can destroy a field within days.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil, mancozeb, or copper-based) immediately and continue on a strict schedule during cool, wet weather.",
+      "Remove and destroy infected plants immediately to prevent rapid spread.",
+      "Avoid overhead irrigation and improve field drainage."
+    ],
+    "prevention": [
+      "Plant certified disease-free seed potatoes.",
+      "Destroy volunteer potato plants and cull piles.",
+      "Monitor local blight forecasts and spray preventively during high-risk weather."
+    ]
+  },
+  "Potato___healthy": {
+    "crop": "Potato",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Rotate crops annually.",
+      "Use certified seed potatoes.",
+      "Monitor fields weekly, especially during humid weather."
+    ]
+  },
+  "Raspberry___healthy": {
+    "crop": "Raspberry",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Prune canes annually for airflow.",
+      "Maintain proper spacing between plants.",
+      "Monitor for pests and disease regularly."
+    ]
+  },
+  "Soybean___healthy": {
+    "crop": "Soybean",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Rotate crops seasonally.",
+      "Use certified disease-free seed.",
+      "Scout fields periodically."
+    ]
+  },
+  "Squash___Powdery_mildew": {
+    "crop": "Squash",
+    "disease": "Powdery Mildew",
+    "is_healthy": false,
+    "symptoms": "White powdery fungal patches on upper and lower leaf surfaces and stems; leaves may yellow and shrivel.",
+    "treatment": [
+      "Apply sulfur, potassium bicarbonate, or neem oil-based fungicide at first sign of white patches.",
+      "Remove and destroy heavily infected leaves.",
+      "Improve air circulation by spacing plants properly and avoiding overcrowding."
+    ],
+    "prevention": [
+      "Plant powdery-mildew-resistant squash varieties.",
+      "Avoid overhead watering; water at the base of plants.",
+      "Ensure full sun exposure and good spacing."
+    ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "crop": "Strawberry",
+    "disease": "Leaf Scorch",
+    "is_healthy": false,
+    "symptoms": "Small dark purple spots on leaves that enlarge and merge, giving leaves a scorched, dried appearance.",
+    "treatment": [
+      "Apply fungicide (captan or myclobutanil) at first sign of spotting, repeating every 7-14 days.",
+      "Remove and destroy infected leaves after harvest.",
+      "Renovate beds after harvest by mowing old foliage."
+    ],
+    "prevention": [
+      "Use disease-free planting stock.",
+      "Avoid overhead irrigation; use drip irrigation instead.",
+      "Space plants for good air circulation."
+    ]
+  },
+  "Strawberry___healthy": {
+    "crop": "Strawberry",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Renovate beds annually after harvest.",
+      "Use drip irrigation instead of overhead watering.",
+      "Monitor plants regularly for early signs of disease."
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "crop": "Tomato",
+    "disease": "Bacterial Spot",
+    "is_healthy": false,
+    "symptoms": "Small, water-soaked, greasy-looking spots on leaves and fruit that turn dark brown with a yellow halo.",
+    "treatment": [
+      "Apply copper-based bactericide mixed with mancozeb; rotate to reduce bacterial resistance.",
+      "Remove and destroy severely infected plants and leaves.",
+      "Avoid overhead watering and handling plants when foliage is wet."
+    ],
+    "prevention": [
+      "Use certified disease-free seed and transplants.",
+      "Rotate crops with non-solanaceous plants for 2-3 years.",
+      "Stake plants to keep foliage off the ground."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "is_healthy": false,
+    "symptoms": "Dark brown spots with concentric target-like rings on older/lower leaves, often surrounded by yellow tissue.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil or mancozeb) at first symptoms and repeat every 7-10 days.",
+      "Remove and destroy infected lower leaves promptly.",
+      "Mulch around plants to prevent soil splash onto leaves."
+    ],
+    "prevention": [
+      "Rotate crops with non-solanaceous plants for 2 years.",
+      "Stake or cage plants for airflow.",
+      "Water at the base of the plant, avoiding wet foliage."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "disease": "Late Blight",
+    "is_healthy": false,
+    "symptoms": "Large, irregular, water-soaked greasy-looking lesions on leaves that turn brown/black rapidly; white mold on leaf undersides in humid weather; can destroy crops within days.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil, mancozeb, or copper-based) immediately and repeat on a strict 5-7 day schedule.",
+      "Remove and destroy infected plants immediately; do not compost them.",
+      "Improve air circulation and avoid overhead watering."
+    ],
+    "prevention": [
+      "Use certified disease-free seed/transplants.",
+      "Avoid planting near infected potato fields.",
+      "Monitor local blight forecasts, especially in cool, wet weather."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "crop": "Tomato",
+    "disease": "Leaf Mold",
+    "is_healthy": false,
+    "symptoms": "Pale green/yellow spots on upper leaf surface with olive-green to grayish-purple fuzzy mold on the underside, common in humid greenhouse conditions.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil or copper-based) at first sign of symptoms.",
+      "Improve ventilation in greenhouses/hoop houses to reduce humidity.",
+      "Remove and destroy infected leaves."
+    ],
+    "prevention": [
+      "Use resistant tomato varieties where available.",
+      "Space plants adequately and prune lower leaves for airflow.",
+      "Avoid overhead watering, especially in enclosed spaces."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "disease": "Septoria Leaf Spot",
+    "is_healthy": false,
+    "symptoms": "Numerous small, circular spots with dark borders and light gray/tan centers, usually starting on lower leaves.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil or mancozeb) at first sign and repeat every 7-10 days.",
+      "Remove and destroy infected lower leaves promptly.",
+      "Mulch soil to prevent spores from splashing onto leaves."
+    ],
+    "prevention": [
+      "Rotate crops with non-solanaceous plants for 1-2 years.",
+      "Stake plants and avoid overhead irrigation.",
+      "Remove volunteer tomato plants and weeds nearby."
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "crop": "Tomato",
+    "disease": "Spider Mites (Two-Spotted Spider Mite)",
+    "is_healthy": false,
+    "symptoms": "Fine yellow/white stippling on leaves, fine webbing on the underside, and leaves that eventually turn bronze and dry out.",
+    "treatment": [
+      "Spray plants with insecticidal soap or neem oil, thoroughly covering leaf undersides.",
+      "Introduce natural predators such as predatory mites or ladybugs.",
+      "Rinse plants with a strong water spray to physically dislodge mites."
+    ],
+    "prevention": [
+      "Avoid drought-stressing plants; keep them well-watered.",
+      "Reduce dust around plants which favors mite outbreaks.",
+      "Monitor regularly, especially in hot, dry weather."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "crop": "Tomato",
+    "disease": "Target Spot",
+    "is_healthy": false,
+    "symptoms": "Brown lesions with concentric rings (target-like pattern) on leaves, stems, and fruit; can cause significant defoliation.",
+    "treatment": [
+      "Apply fungicide (chlorothalonil or azoxystrobin) at first symptoms and repeat every 7-14 days.",
+      "Remove and destroy infected plant debris after harvest.",
+      "Improve air circulation through proper staking and pruning."
+    ],
+    "prevention": [
+      "Rotate crops with non-host plants.",
+      "Avoid overhead irrigation.",
+      "Maintain balanced fertilization to keep plants vigorous."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "crop": "Tomato",
+    "disease": "Tomato Yellow Leaf Curl Virus",
+    "is_healthy": false,
+    "symptoms": "Upward curling and yellowing of leaves, stunted growth, and reduced fruit set. Spread by whiteflies.",
+    "treatment": [
+      "Remove and destroy infected plants immediately to prevent spread to healthy plants.",
+      "Control whitefly populations using insecticidal soap, neem oil, or approved insecticides.",
+      "There is no cure once a plant is infected; focus on vector control and prevention."
+    ],
+    "prevention": [
+      "Use virus-resistant tomato varieties where available.",
+      "Use reflective mulches or fine mesh netting to deter whiteflies.",
+      "Control weeds nearby that can host whiteflies."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "disease": "Tomato Mosaic Virus",
+    "is_healthy": false,
+    "symptoms": "Mottled light and dark green mosaic pattern on leaves, leaf curling, stunted growth, and distorted fruit.",
+    "treatment": [
+      "Remove and destroy infected plants; there is no chemical cure for viral infections.",
+      "Disinfect tools and hands with a 10% bleach solution after handling infected plants.",
+      "Avoid using tobacco products near plants, as the virus can spread via contact."
+    ],
+    "prevention": [
+      "Use certified virus-free seed and resistant varieties.",
+      "Wash hands and sanitize tools between handling plants.",
+      "Control aphids and other insects that can spread the virus."
+    ]
+  },
+  "Tomato___healthy": {
+    "crop": "Tomato",
+    "disease": "Healthy",
+    "is_healthy": true,
+    "symptoms": "No visible disease symptoms detected.",
+    "treatment": [
+      "No treatment needed. Continue regular monitoring."
+    ],
+    "prevention": [
+      "Rotate crops seasonally.",
+      "Stake or cage plants for airflow.",
+      "Water at the base and monitor regularly for pests/disease."
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset (never commit raw image data)
+data/
+*.zip
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
